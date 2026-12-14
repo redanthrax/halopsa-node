@@ -27,14 +27,14 @@ importers:
   .:
     devDependencies:
       '@n8n/eslint-plugin-community-nodes':
-        specifier: 1.6.0
-        version: 1.6.0(eslint@10.16.0)(n8n-workflow@2.22.3(zod@4.6.7))(typescript@6.0.3)
+        specifier: 1.6.1
+        version: 1.6.1(eslint@10.16.0)(n8n-workflow@2.22.3(zod@4.6.7))(typescript@6.0.3)
       '@n8n/node-cli':
-        specifier: 1.6.0
-        version: 1.6.0(@browserbasehq/sdk@2.30.0)(@browserbasehq/stagehand@1.14.0(@playwright/test@1.60.0)(deepmerge@4.3.1)(dotenv@16.4.5)(openai@6.49.0(ws@8.23.2)(zod@4.6.7))(zod@4.6.7))(@ibm-cloud/watsonx-ai@1.7.13)(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))(@typescript-eslint/parser@8.75.0(eslint@10.16.0)(typescript@6.0.3))(@typescript-eslint/utils@8.75.0(eslint@10.16.0)(typescript@6.0.3))(eslint@10.16.0)(ibm-cloud-sdk-core@5.4.20)(ignore@7.0.17)(jsonwebtoken@9.0.3)(n8n-workflow@2.22.3(zod@4.6.7))(openai@6.49.0(ws@8.23.2)(zod@4.6.7))(playwright@1.60.0)(typescript@6.0.3)(ws@8.23.2)
+        specifier: 1.6.2
+        version: 1.6.2(@browserbasehq/sdk@2.30.0)(@browserbasehq/stagehand@1.14.0(@playwright/test@1.60.0)(deepmerge@4.3.1)(dotenv@16.4.5)(openai@6.49.0(ws@8.23.2)(zod@4.6.7))(zod@4.6.7))(@ibm-cloud/watsonx-ai@1.7.13)(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))(@typescript-eslint/parser@8.75.0(eslint@10.16.0)(typescript@6.0.3))(@typescript-eslint/utils@8.75.0(eslint@10.16.0)(typescript@6.0.3))(eslint@10.16.0)(ibm-cloud-sdk-core@5.4.20)(ignore@7.0.17)(jsonwebtoken@9.0.3)(n8n-workflow@2.22.3(zod@4.6.7))(openai@6.49.0(ws@8.23.2)(zod@4.6.7))(playwright@1.60.0)(typescript@6.0.3)(ws@8.23.2)
       '@types/node':
-        specifier: 26.6.11
-        version: 26.6.11
+        specifier: 26.6.12
+        version: 26.6.12
       '@typescript-eslint/parser':
         specifier: 8.75.0
         version: 8.75.0(eslint@10.16.0)(typescript@6.0.3)
@@ -595,8 +595,8 @@ packages:
       react-dom:
         optional: true
 
-  '@langchain/langgraph@1.7.8':
-    resolution: {integrity: sha512-3g1kjQ7v9hBfMew6CqZZccPM8KpR7U8zvn+3RwZEjmgP2XajdsELGFh1bXoLDZwzc0+zPaiqxF6251SvSfAh6A==}
+  '@langchain/langgraph@1.7.9':
+    resolution: {integrity: sha512-296RxxmQ7yMJiMUJbco2K+2OTW+XXO8alqSJYvlPh9+MKUREs229wfbVIlX+CCnOTiv/tnaEHh273uJ4BCPiPg==}
     engines: {node: '>=18'}
     peerDependencies:
       '@langchain/core': ^1.3.4
@@ -623,31 +623,31 @@ packages:
     peerDependencies:
       '@langchain/core': ^1.0.0
 
-  '@n8n/ai-node-sdk@1.6.0':
-    resolution: {integrity: sha512-eWnTRRqTXErmciEZmiBXqE2AOKmvld1isISb8s5UCnfVCfMysE7i5XBHHDHyB9YiisgFTXX2hmKjI0J3uDZDhQ==}
+  '@n8n/ai-node-sdk@1.6.2':
+    resolution: {integrity: sha512-ZnfEVMPhVVxq7SrhklS2aSsIObDmA9rsUHVm7SxTmPjd63t8JbJ1EnAMWhhICa8czVjNKhVCF8YCggNE2VYkGQ==}
 
-  '@n8n/ai-utilities@1.6.0':
-    resolution: {integrity: sha512-1f1u5pXBQepEOnc5DDDFh1z21dsmHmJmgyghaXq79M8Xk8uazGUiBetHlp4KCOjVReABsre8r3EUz3RrIaT72Q==}
+  '@n8n/ai-utilities@1.6.2':
+    resolution: {integrity: sha512-RRkx82Ftu11sWtJwG5zOfhNn9exYFBF8VVGqj1doNJ9VoiYSxonrSsUbloGIWF7aG2vJBZGvdbEDoHtjuY8iqg==}
 
-  '@n8n/api-types@2.6.0':
-    resolution: {integrity: sha512-of/pQoOXaI1amECYbF6y2TOprtvRJlbb+mnSSffFYINdnsTczWKp8Op1+tn+gX1aBK4DP11I7lFJEoxLysCX1w==}
+  '@n8n/api-types@2.6.1':
+    resolution: {integrity: sha512-ktYvBFHBzjHBuWe3rQFhAs7qeM29h9GvMclI6FTjtoe0aT8QMtpz+HQks9i6o7dFJfbZ8AghL5GMgq58GjaPHA==}
     peerDependencies:
       zod: 3.25.76
 
-  '@n8n/backend-common@2.6.0':
-    resolution: {integrity: sha512-iffyI8URl7HxT1+iaNmk2+iMzzNUNBTkPQa0gMAshDx6kWdHKsJu2QfuJ+HpNjjXMtgMnqMGf6niHmcyhN6muQ==}
+  '@n8n/backend-common@2.6.1':
+    resolution: {integrity: sha512-yrUxt0ujXsMpCA9PQif5sJH0TeKjyOMPsXwcKFnHo7vyEtWy5sApjrAi6R6yUCBU4iUuLpOgAf1+Ce8s3mogMA==}
 
-  '@n8n/backend-network@2.6.0':
-    resolution: {integrity: sha512-Wllem22ssfm1SNR34xjzF4WQwvo9qkPIjNG+jnMZGq+Ro3ebHVXymB981gjaoD/1TeeufuNPjEW6VMUuzuMs6Q==}
+  '@n8n/backend-network@2.6.2':
+    resolution: {integrity: sha512-uwQRQ/LF7GCIdqzYm5B2FOxY7Gkh0pUchdTptnAe7IPHOTS5ZOYcsdxKQLlLMD0OuEH/8P0tY+IUjX3jn7mj3w==}
 
-  '@n8n/config@3.6.0':
-    resolution: {integrity: sha512-IMMXpzN5jGt8OoCVLSgt0+d2tWRBP6PFbHPlnHjAgAhkatrhzAIHWrk0y+TqHiPEzgaLJ/wEZOCH4qMQWhhwiA==}
+  '@n8n/config@3.6.1':
+    resolution: {integrity: sha512-Cq0Mt9hBrsenLBdXiOOoxS+laaqOYN5sF6gmneih8MxahZdKyyK1YI9LCxP8UISk5Jsm88CkEI0yv9Q4pSt0Fg==}
 
   '@n8n/constants@1.5.0':
     resolution: {integrity: sha512-Rm0VKtTxGJw++cKnMbdlVwUqqYH12no1E3PHBGITTywlcM5V5lb9pzSOw4qFa3ESwx71eHHf3e42CvSWQkL0eA==}
 
-  '@n8n/decorators@2.6.0':
-    resolution: {integrity: sha512-B5ZuCOFWR8f0eI6WgxdOPOijsvPNGjyV6oTQrFj4oltTAm+NvWwWKO0WTA9NBJunETf0uDUBcqxdqeQ0wpo6aA==}
+  '@n8n/decorators@2.6.1':
+    resolution: {integrity: sha512-omxm1tjY+9iKv5rRQPofo5qJiXuMP4xaaWhcNKPzft2nA/joft77gEpk9mFKxBlWn9VxZBZ40wCKyU2/25Z6aA==}
 
   '@n8n/di@1.4.0':
     resolution: {integrity: sha512-iYaPbpcc8lZ1COfwICoIvrCQ6aJyJxPhZXxngUFSIBa1XSY0XL0pR9mWfK580CCSMReixds3uq1m5K2xuodxtg==}
@@ -658,8 +658,8 @@ packages:
   '@n8n/errors@1.5.0':
     resolution: {integrity: sha512-SiQZZITQfaS4zzs0dCbbZV5yb7X3HhFQd154sQo0kAAgosFCkb4RfYiCIJT/tHNj5zOM3fJPSPCSNzfkWLA7/A==}
 
-  '@n8n/eslint-plugin-community-nodes@1.6.0':
-    resolution: {integrity: sha512-ohg6nYfOZdxdugBTI0zr2x41Rx1syqsNmng7XneqOfjkM/UMaSbZ9BddOcwMtPKUfyZBe5SlkM5wejAl29Aurw==}
+  '@n8n/eslint-plugin-community-nodes@1.6.1':
+    resolution: {integrity: sha512-eFD/jmZ7bMsvSU0REdlK0uhYd+rqfZtMwlPFNgRGWHhz+9DEWvpPjEVTzIXKql4spFqiHiUConVzwhTepgDI2g==}
     peerDependencies:
       eslint: 9.29.0
       n8n-workflow: 2.22.3
@@ -667,13 +667,13 @@ packages:
   '@n8n/expression-runtime@0.14.2':
     resolution: {integrity: sha512-pZbjJs1ZNYeEmMxhX4zclZtTDDKxk/2RzyXQPLEbx5SDJR1a4bENZKkn/xa5vW8VcWBVcwx7ANS+uTkekRDsVg==}
 
-  '@n8n/inbound-auth@1.6.0':
-    resolution: {integrity: sha512-6dBiQzDK1sFb6AaoFETOlZLhgKb9vood459cVv2MoNLUxE2nVdLRSHuqtJmRIPU7o/dJC3FthtuZbLOctVVs5w==}
+  '@n8n/inbound-auth@1.6.1':
+    resolution: {integrity: sha512-Hkc25wpyXrV9/30JQl6ienrKYImI+57HTJJUeodUoX8eT7l+fk9jepw163G284VW3X7BFzqdLuaFPwBXpxBQrg==}
     peerDependencies:
       zod: 3.25.76
 
-  '@n8n/node-cli@1.6.0':
-    resolution: {integrity: sha512-IL5BuGxxJtYsqNzPP0VpJzZF8BRaMEL3yo75Hq88emTtqYT0CU8QyIfPQoCKQtsXyiaqlecEQoAUkrT5reQUKA==}
+  '@n8n/node-cli@1.6.2':
+    resolution: {integrity: sha512-4WeW+bqnn8zdFyhPli/tM406ktzrr1kqalLbnJX/mP8NI1SGZFUpQPFuK+VskvFlCw6oMMDbyWVKlA11bWHK6w==}
     hasBin: true
     peerDependencies:
       eslint: '>= 9'
@@ -688,8 +688,8 @@ packages:
   '@n8n/typescript-config@2.4.0':
     resolution: {integrity: sha512-53pPeEfATsNCT3zBXiVijPWBq5s13JCX+c97mrTqf6l8PMLo1xF0fJgfo8wA0WHO0S+kAlqdP5lVIJQOqV0LLA==}
 
-  '@n8n/utils@2.6.0':
-    resolution: {integrity: sha512-yhSjHfr8DgmUUHwYw5Fabp6DVxdLzTTNstq+mgejEU+Nj8IkcCpHHSDjqF0davkk2xhcPw4/Rgamf8dmSv1HbQ==}
+  '@n8n/utils@2.6.1':
+    resolution: {integrity: sha512-cicZfAHxKTkYKt9XXO/RnFlVD9EjVNrmfOvaqNqsyVSVtbO3uY666qSxSRHINVrsr1ZdTezUg6T0XvKmjYM4Ag==}
 
   '@n8n_io/ai-assistant-sdk@1.27.0':
     resolution: {integrity: sha512-xCELByG49K24I1rVx6o3FueAH1+cu66d7ojoQepkbfsphIK0HLZisTCZ3/MmgtZUjvXMUI0Ekg46NWHvMMcJtQ==}
@@ -861,8 +861,8 @@ packages:
   '@types/node@18.19.80':
     resolution: {integrity: sha512-kEWeMwMeIvxYkeg1gTc01awpwLbfMRZXdIhwRcakd/KlK53jmRC26LqcbIt7fnAQTu5GzlnWmzA3H6+l1u6xxQ==}
 
-  '@types/node@26.6.11':
-    resolution: {integrity: sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==}
+  '@types/node@26.6.12':
+    resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
 
   '@types/tough-cookie@4.0.0':
     resolution: {integrity: sha512-I99sngh224D0M7XgW1s120zxCt3VYQ3IQsuw3P3jbq5GG4yc79+ZjyKznyOGIQrflfylLgcfekeZW/vk0yng6A==}
@@ -1504,8 +1504,8 @@ packages:
       eslint-plugin-import-x:
         optional: true
 
-  eslint-plugin-import-x@4.19.0:
-    resolution: {integrity: sha512-s02TswBLKaJML77vJAUNJuB1BUKbXJUzvdWXN5tiWrSfJ7m43vpPkEh2TsgUP5UR8gTL+Ywuydcw4ndkun5vAQ==}
+  eslint-plugin-import-x@4.20.0:
+    resolution: {integrity: sha512-wTzblHd5CxJMHVeVixJPw6RcKdnadqcr2Wmb8HRCZ+uMsQochCBKSV30FnvfkaXjBipFzTHTB11nUvdvDdAIVA==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
       '@typescript-eslint/parser': '*'
@@ -2460,8 +2460,8 @@ packages:
     resolution: {integrity: sha512-/+5VFTchJDoVj3bhoqi6UeymcD00DAwb1nJwamzPvHEszJ4FpF6SNNbUbOS8yI56qHzdV8eK0qEfOSiodkTdxg==}
     engines: {node: '>= 0.4'}
 
-  postcss@8.5.34:
-    resolution: {integrity: sha512-P1Qzj0XXZjMda74C7qiVnBG90UKNbyNUAOeQRBW8X63RsIMV57gevRqjnkELdwtZ/S2/uQFksJhmwuN8xShLPw==}
+  postcss@8.5.35:
+    resolution: {integrity: sha512-BcO2AITrmcLMT9E6ePMePF2b8zIO3bDQrwcojnCZFncJ0V5cdITS09TOST7mj1wm/lCCMPmwkYUX3kY5zdLifA==}
     engines: {node: ^10 || ^12 || >=14}
 
   powershell-utils@0.1.0:
@@ -3266,7 +3266,7 @@ snapshots:
       p-queue: 9.3.5
       p-retry: 7.1.1
 
-  '@langchain/langgraph@1.7.8(@langchain/core@1.2.8(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))(zod@4.6.7)':
+  '@langchain/langgraph@1.7.9(@langchain/core@1.2.8(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))(zod@4.6.7)':
     dependencies:
       '@langchain/core': 1.2.8(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)
       '@langchain/langgraph-checkpoint': 1.2.3(@langchain/core@1.2.8(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))
@@ -3309,9 +3309,9 @@ snapshots:
       '@langchain/core': 1.2.8(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)
       js-tiktoken: 1.0.21
 
-  '@n8n/ai-node-sdk@1.6.0(@browserbasehq/sdk@2.30.0)(@browserbasehq/stagehand@1.14.0(@playwright/test@1.60.0)(deepmerge@4.3.1)(dotenv@16.4.5)(openai@6.49.0(ws@8.23.2)(zod@4.6.7))(zod@4.6.7))(@ibm-cloud/watsonx-ai@1.7.13)(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))(ibm-cloud-sdk-core@5.4.20)(ignore@7.0.17)(jsonwebtoken@9.0.3)(openai@6.49.0(ws@8.23.2)(zod@4.6.7))(playwright@1.60.0)(ws@8.23.2)':
+  '@n8n/ai-node-sdk@1.6.2(@browserbasehq/sdk@2.30.0)(@browserbasehq/stagehand@1.14.0(@playwright/test@1.60.0)(deepmerge@4.3.1)(dotenv@16.4.5)(openai@6.49.0(ws@8.23.2)(zod@4.6.7))(zod@4.6.7))(@ibm-cloud/watsonx-ai@1.7.13)(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))(ibm-cloud-sdk-core@5.4.20)(ignore@7.0.17)(jsonwebtoken@9.0.3)(openai@6.49.0(ws@8.23.2)(zod@4.6.7))(playwright@1.60.0)(ws@8.23.2)':
     dependencies:
-      '@n8n/ai-utilities': 1.6.0(@browserbasehq/sdk@2.30.0)(@browserbasehq/stagehand@1.14.0(@playwright/test@1.60.0)(deepmerge@4.3.1)(dotenv@16.4.5)(openai@6.49.0(ws@8.23.2)(zod@4.6.7))(zod@4.6.7))(@ibm-cloud/watsonx-ai@1.7.13)(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))(ibm-cloud-sdk-core@5.4.20)(ignore@7.0.17)(jsonwebtoken@9.0.3)(openai@6.49.0(ws@8.23.2)(zod@4.6.7))(playwright@1.60.0)(ws@8.23.2)
+      '@n8n/ai-utilities': 1.6.2(@browserbasehq/sdk@2.30.0)(@browserbasehq/stagehand@1.14.0(@playwright/test@1.60.0)(deepmerge@4.3.1)(dotenv@16.4.5)(openai@6.49.0(ws@8.23.2)(zod@4.6.7))(zod@4.6.7))(@ibm-cloud/watsonx-ai@1.7.13)(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))(ibm-cloud-sdk-core@5.4.20)(ignore@7.0.17)(jsonwebtoken@9.0.3)(openai@6.49.0(ws@8.23.2)(zod@4.6.7))(playwright@1.60.0)(ws@8.23.2)
     transitivePeerDependencies:
       - '@arcjet/redact'
       - '@aws-crypto/sha256-js'
@@ -3444,7 +3444,7 @@ snapshots:
       - ws
       - youtubei.js
 
-  '@n8n/ai-utilities@1.6.0(@browserbasehq/sdk@2.30.0)(@browserbasehq/stagehand@1.14.0(@playwright/test@1.60.0)(deepmerge@4.3.1)(dotenv@16.4.5)(openai@6.49.0(ws@8.23.2)(zod@4.6.7))(zod@4.6.7))(@ibm-cloud/watsonx-ai@1.7.13)(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))(ibm-cloud-sdk-core@5.4.20)(ignore@7.0.17)(jsonwebtoken@9.0.3)(openai@6.49.0(ws@8.23.2)(zod@4.6.7))(playwright@1.60.0)(ws@8.23.2)':
+  '@n8n/ai-utilities@1.6.2(@browserbasehq/sdk@2.30.0)(@browserbasehq/stagehand@1.14.0(@playwright/test@1.60.0)(deepmerge@4.3.1)(dotenv@16.4.5)(openai@6.49.0(ws@8.23.2)(zod@4.6.7))(zod@4.6.7))(@ibm-cloud/watsonx-ai@1.7.13)(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))(ibm-cloud-sdk-core@5.4.20)(ignore@7.0.17)(jsonwebtoken@9.0.3)(openai@6.49.0(ws@8.23.2)(zod@4.6.7))(playwright@1.60.0)(ws@8.23.2)':
     dependencies:
       '@ai-sdk/provider': 4.0.40
       '@langchain/classic': 1.0.27(@langchain/core@1.2.8(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)
@@ -3452,11 +3452,11 @@ snapshots:
       '@langchain/core': 1.2.8(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)
       '@langchain/openai': 1.4.4(@langchain/core@1.2.8(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))(ws@8.23.2)
       '@langchain/textsplitters': 1.0.1(@langchain/core@1.2.8(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))
-      '@n8n/api-types': 2.6.0(zod@3.25.76)
-      '@n8n/backend-network': 2.6.0
+      '@n8n/api-types': 2.6.1(zod@3.25.76)
+      '@n8n/backend-network': 2.6.2
       '@n8n/errors': 1.5.0
       '@n8n/typescript-config': 2.4.0
-      '@n8n/utils': 2.6.0
+      '@n8n/utils': 2.6.1
       '@thednp/dommatrix': 3.1.7
       js-tiktoken: 1.0.21
       langchain: 1.2.30(@langchain/core@1.2.8(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)
@@ -3599,26 +3599,26 @@ snapshots:
       - ws
       - youtubei.js
 
-  '@n8n/api-types@2.6.0(zod@3.25.76)':
+  '@n8n/api-types@2.6.1(zod@3.25.76)':
     dependencies:
       '@asteasolutions/zod-to-openapi': 7.3.4(zod@3.25.76)
-      '@n8n/inbound-auth': 1.6.0(zod@3.25.76)
+      '@n8n/inbound-auth': 1.6.1(zod@3.25.76)
       '@n8n/permissions': 1.6.0
-      '@n8n/utils': 2.6.0
+      '@n8n/utils': 2.6.1
       '@n8n_io/ai-assistant-sdk': 1.27.0
       n8n-workflow: 2.22.3(zod@3.25.76)
       validator: 13.15.26
       xss: 1.0.15
       zod: 3.25.76
 
-  '@n8n/backend-common@2.6.0(zod@3.25.76)':
+  '@n8n/backend-common@2.6.1(zod@3.25.76)':
     dependencies:
-      '@n8n/config': 3.6.0
+      '@n8n/config': 3.6.1
       '@n8n/constants': 1.5.0
-      '@n8n/decorators': 2.6.0(zod@3.25.76)
+      '@n8n/decorators': 2.6.1(zod@3.25.76)
       '@n8n/di': 1.4.0
       '@n8n/errors': 1.5.0
-      '@n8n/utils': 2.6.0
+      '@n8n/utils': 2.6.1
       callsites: 3.1.0
       flatted: 3.4.2
       logform: 2.6.1
@@ -3630,14 +3630,14 @@ snapshots:
     transitivePeerDependencies:
       - zod
 
-  '@n8n/backend-network@2.6.0':
+  '@n8n/backend-network@2.6.2':
     dependencies:
-      '@n8n/backend-common': 2.6.0(zod@3.25.76)
-      '@n8n/config': 3.6.0
+      '@n8n/backend-common': 2.6.1(zod@3.25.76)
+      '@n8n/config': 3.6.1
       '@n8n/constants': 1.5.0
       '@n8n/di': 1.4.0
       '@n8n/errors': 1.5.0
-      '@n8n/utils': 2.6.0
+      '@n8n/utils': 2.6.1
       axios: 1.20.0(debug@4.3.4)
       cache-manager: 5.2.3
       form-data: 4.0.6
@@ -3653,7 +3653,7 @@ snapshots:
       - debug
       - supports-color
 
-  '@n8n/config@3.6.0':
+  '@n8n/config@3.6.1':
     dependencies:
       '@n8n/constants': 1.5.0
       '@n8n/di': 1.4.0
@@ -3662,9 +3662,9 @@ snapshots:
 
   '@n8n/constants@1.5.0': {}
 
-  '@n8n/decorators@2.6.0(zod@3.25.76)':
+  '@n8n/decorators@2.6.1(zod@3.25.76)':
     dependencies:
-      '@n8n/api-types': 2.6.0(zod@3.25.76)
+      '@n8n/api-types': 2.6.1(zod@3.25.76)
       '@n8n/constants': 1.5.0
       '@n8n/di': 1.4.0
       '@n8n/errors': 1.5.0
@@ -3686,10 +3686,10 @@ snapshots:
     dependencies:
       callsites: 3.1.0
 
-  '@n8n/eslint-plugin-community-nodes@1.6.0(eslint@10.16.0)(n8n-workflow@2.22.3(zod@4.6.7))(typescript@6.0.3)':
+  '@n8n/eslint-plugin-community-nodes@1.6.1(eslint@10.16.0)(n8n-workflow@2.22.3(zod@4.6.7))(typescript@6.0.3)':
     dependencies:
       '@n8n/constants': 1.5.0
-      '@n8n/utils': 2.6.0
+      '@n8n/utils': 2.6.1
       '@typescript-eslint/typescript-estree': 8.70.0(typescript@6.0.3)
       '@typescript-eslint/utils': 8.70.0(eslint@10.16.0)(typescript@6.0.3)
       change-case: 5.4.4
@@ -3700,7 +3700,7 @@ snapshots:
       fastest-levenshtein: 1.0.16
       n8n-workflow: 2.22.3(zod@4.6.7)
       pluralize: 8.0.0
-      postcss: 8.5.34
+      postcss: 8.5.35
       saxes: 6.0.0
     transitivePeerDependencies:
       - supports-color
@@ -3720,25 +3720,25 @@ snapshots:
       title-case: 3.0.3
       transliteration: 2.3.5
 
-  '@n8n/inbound-auth@1.6.0(zod@3.25.76)':
+  '@n8n/inbound-auth@1.6.1(zod@3.25.76)':
     dependencies:
       '@n8n/errors': 1.5.0
       '@n8n/permissions': 1.6.0
       n8n-workflow: 2.22.3(zod@3.25.76)
       zod: 3.25.76
 
-  '@n8n/node-cli@1.6.0(@browserbasehq/sdk@2.30.0)(@browserbasehq/stagehand@1.14.0(@playwright/test@1.60.0)(deepmerge@4.3.1)(dotenv@16.4.5)(openai@6.49.0(ws@8.23.2)(zod@4.6.7))(zod@4.6.7))(@ibm-cloud/watsonx-ai@1.7.13)(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))(@typescript-eslint/parser@8.75.0(eslint@10.16.0)(typescript@6.0.3))(@typescript-eslint/utils@8.75.0(eslint@10.16.0)(typescript@6.0.3))(eslint@10.16.0)(ibm-cloud-sdk-core@5.4.20)(ignore@7.0.17)(jsonwebtoken@9.0.3)(n8n-workflow@2.22.3(zod@4.6.7))(openai@6.49.0(ws@8.23.2)(zod@4.6.7))(playwright@1.60.0)(typescript@6.0.3)(ws@8.23.2)':
+  '@n8n/node-cli@1.6.2(@browserbasehq/sdk@2.30.0)(@browserbasehq/stagehand@1.14.0(@playwright/test@1.60.0)(deepmerge@4.3.1)(dotenv@16.4.5)(openai@6.49.0(ws@8.23.2)(zod@4.6.7))(zod@4.6.7))(@ibm-cloud/watsonx-ai@1.7.13)(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))(@typescript-eslint/parser@8.75.0(eslint@10.16.0)(typescript@6.0.3))(@typescript-eslint/utils@8.75.0(eslint@10.16.0)(typescript@6.0.3))(eslint@10.16.0)(ibm-cloud-sdk-core@5.4.20)(ignore@7.0.17)(jsonwebtoken@9.0.3)(n8n-workflow@2.22.3(zod@4.6.7))(openai@6.49.0(ws@8.23.2)(zod@4.6.7))(playwright@1.60.0)(typescript@6.0.3)(ws@8.23.2)':
     dependencies:
       '@clack/prompts': 0.11.0
       '@eslint/js': 9.39.5
-      '@n8n/ai-node-sdk': 1.6.0(@browserbasehq/sdk@2.30.0)(@browserbasehq/stagehand@1.14.0(@playwright/test@1.60.0)(deepmerge@4.3.1)(dotenv@16.4.5)(openai@6.49.0(ws@8.23.2)(zod@4.6.7))(zod@4.6.7))(@ibm-cloud/watsonx-ai@1.7.13)(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))(ibm-cloud-sdk-core@5.4.20)(ignore@7.0.17)(jsonwebtoken@9.0.3)(openai@6.49.0(ws@8.23.2)(zod@4.6.7))(playwright@1.60.0)(ws@8.23.2)
-      '@n8n/eslint-plugin-community-nodes': 1.6.0(eslint@10.16.0)(n8n-workflow@2.22.3(zod@4.6.7))(typescript@6.0.3)
-      '@n8n/utils': 2.6.0
+      '@n8n/ai-node-sdk': 1.6.2(@browserbasehq/sdk@2.30.0)(@browserbasehq/stagehand@1.14.0(@playwright/test@1.60.0)(deepmerge@4.3.1)(dotenv@16.4.5)(openai@6.49.0(ws@8.23.2)(zod@4.6.7))(zod@4.6.7))(@ibm-cloud/watsonx-ai@1.7.13)(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))(ibm-cloud-sdk-core@5.4.20)(ignore@7.0.17)(jsonwebtoken@9.0.3)(openai@6.49.0(ws@8.23.2)(zod@4.6.7))(playwright@1.60.0)(ws@8.23.2)
+      '@n8n/eslint-plugin-community-nodes': 1.6.1(eslint@10.16.0)(n8n-workflow@2.22.3(zod@4.6.7))(typescript@6.0.3)
+      '@n8n/utils': 2.6.1
       '@oclif/core': 4.14.0
       change-case: 5.4.4
       eslint: 10.16.0
-      eslint-import-resolver-typescript: 4.4.6(@typescript-eslint/utils@8.75.0(eslint@10.16.0)(typescript@6.0.3))(eslint-plugin-import-x@4.19.0(@typescript-eslint/parser@8.75.0(eslint@10.16.0)(typescript@6.0.3))(@typescript-eslint/utils@8.75.0(eslint@10.16.0)(typescript@6.0.3))(eslint@10.16.0))(eslint@10.16.0)
-      eslint-plugin-import-x: 4.19.0(@typescript-eslint/parser@8.75.0(eslint@10.16.0)(typescript@6.0.3))(@typescript-eslint/utils@8.75.0(eslint@10.16.0)(typescript@6.0.3))(eslint@10.16.0)
+      eslint-import-resolver-typescript: 4.4.6(@typescript-eslint/utils@8.75.0(eslint@10.16.0)(typescript@6.0.3))(eslint-plugin-import-x@4.20.0(@typescript-eslint/parser@8.75.0(eslint@10.16.0)(typescript@6.0.3))(@typescript-eslint/utils@8.75.0(eslint@10.16.0)(typescript@6.0.3))(eslint@10.16.0))(eslint@10.16.0)
+      eslint-plugin-import-x: 4.20.0(@typescript-eslint/parser@8.75.0(eslint@10.16.0)(typescript@6.0.3))(@typescript-eslint/utils@8.75.0(eslint@10.16.0)(typescript@6.0.3))(eslint@10.16.0)
       eslint-plugin-n8n-nodes-base: 2.0.0(eslint@10.16.0)(typescript@6.0.3)
       fast-glob: 3.3.3
       handlebars: 4.7.10
@@ -3898,7 +3898,7 @@ snapshots:
 
   '@n8n/typescript-config@2.4.0': {}
 
-  '@n8n/utils@2.6.0':
+  '@n8n/utils@2.6.1':
     dependencies:
       '@n8n/constants': 1.5.0
       jssha: 3.3.1
@@ -4061,7 +4061,7 @@ snapshots:
 
   '@types/node-fetch@2.6.13':
     dependencies:
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       form-data: 4.0.6
 
   '@types/node@18.19.130':
@@ -4072,7 +4072,7 @@ snapshots:
     dependencies:
       undici-types: 5.26.5
 
-  '@types/node@26.6.11':
+  '@types/node@26.6.12':
     dependencies:
       undici-types: 8.9.0
 
@@ -4123,7 +4123,7 @@ snapshots:
 
   '@typescript-eslint/project-service@8.70.0(typescript@6.0.3)':
     dependencies:
-      '@typescript-eslint/tsconfig-utils': 8.70.0(typescript@6.0.3)
+      '@typescript-eslint/tsconfig-utils': 8.75.0(typescript@6.0.3)
       '@typescript-eslint/types': 8.75.0
       debug: 4.4.3(supports-color@8.1.1)
       typescript: 6.0.3
@@ -4682,7 +4682,7 @@ snapshots:
       '@typescript-eslint/utils': 8.75.0(eslint@10.16.0)(typescript@6.0.3)
       unrs-resolver: 1.13.0
 
-  eslint-import-resolver-typescript@4.4.6(@typescript-eslint/utils@8.75.0(eslint@10.16.0)(typescript@6.0.3))(eslint-plugin-import-x@4.19.0(@typescript-eslint/parser@8.75.0(eslint@10.16.0)(typescript@6.0.3))(@typescript-eslint/utils@8.75.0(eslint@10.16.0)(typescript@6.0.3))(eslint@10.16.0))(eslint@10.16.0):
+  eslint-import-resolver-typescript@4.4.6(@typescript-eslint/utils@8.75.0(eslint@10.16.0)(typescript@6.0.3))(eslint-plugin-import-x@4.20.0(@typescript-eslint/parser@8.75.0(eslint@10.16.0)(typescript@6.0.3))(@typescript-eslint/utils@8.75.0(eslint@10.16.0)(typescript@6.0.3))(eslint@10.16.0))(eslint@10.16.0):
     dependencies:
       debug: 4.4.3(supports-color@8.1.1)
       eslint: 10.16.0
@@ -4693,12 +4693,12 @@ snapshots:
       tinyglobby: 0.2.17
       unrs-resolver: 1.13.0
     optionalDependencies:
-      eslint-plugin-import-x: 4.19.0(@typescript-eslint/parser@8.75.0(eslint@10.16.0)(typescript@6.0.3))(@typescript-eslint/utils@8.75.0(eslint@10.16.0)(typescript@6.0.3))(eslint@10.16.0)
+      eslint-plugin-import-x: 4.20.0(@typescript-eslint/parser@8.75.0(eslint@10.16.0)(typescript@6.0.3))(@typescript-eslint/utils@8.75.0(eslint@10.16.0)(typescript@6.0.3))(eslint@10.16.0)
     transitivePeerDependencies:
       - '@typescript-eslint/utils'
       - supports-color
 
-  eslint-plugin-import-x@4.19.0(@typescript-eslint/parser@8.75.0(eslint@10.16.0)(typescript@6.0.3))(@typescript-eslint/utils@8.75.0(eslint@10.16.0)(typescript@6.0.3))(eslint@10.16.0):
+  eslint-plugin-import-x@4.20.0(@typescript-eslint/parser@8.75.0(eslint@10.16.0)(typescript@6.0.3))(@typescript-eslint/utils@8.75.0(eslint@10.16.0)(typescript@6.0.3))(eslint@10.16.0):
     dependencies:
       '@typescript-eslint/types': 8.75.0
       cjs-module-lexer: 2.3.0
@@ -5330,7 +5330,7 @@ snapshots:
   langchain@1.2.30(@langchain/core@1.2.8(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.2)(zod@4.6.7))(ws@8.23.2):
     dependencies:
       '@langchain/core': 1.2.8(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)
-      '@langchain/langgraph': 1.7.8(@langchain/core@1.2.8(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))(zod@4.6.7)
+      '@langchain/langgraph': 1.7.9(@langchain/core@1.2.8(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))(zod@4.6.7)
       '@langchain/langgraph-checkpoint': 1.2.3(@langchain/core@1.2.8(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))
       langsmith: 0.14.6(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)
       uuid: 11.1.1
@@ -5696,7 +5696,7 @@ snapshots:
 
   possible-typed-array-names@1.1.0: {}
 
-  postcss@8.5.34:
+  postcss@8.5.35:
     dependencies:
       nanoid: 3.3.18
       picocolors: 1.1.1
